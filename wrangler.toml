@@ -1,0 +1,9 @@
+name = "yazan-store"
+pages_build_output_dir = ".vercel/output/static"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yazan-store-db"
+database_id = 5ca25d94-ea55-43be-b28f-0267631311af
